@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+.personal-container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+}
+
+.navlist {
+    display: flex;
+    gap: 3.5rem;
+    height: 15vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+.navlist li {
+    list-style: none;
+}
+
+.navlist li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.navlist li a:hover {
+    color: #5DB9EE;
+}
+
+.left-container {
+    background: #000;
+    width: 70%;
+    min-height: 100vh;
+    padding-left: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+.icons {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.icons a {
+    color: #bbb;
+    font-size: 1.7rem;
+    transition: 0.3s;
+}
+
+.icons a:hover {
+    color: #5DB9EE;
+    transform: scale(1.2);
+}
+
+.contact {
+    margin-left: 5rem;
+    max-width: 650px;
+}
+
+.contact .intro {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+.contact .intro span {
+    color: #5DB9EE;
+}
+
+.contact h1 {
+    font-size: 4rem;
+    color: #5DB9EE;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.contact .detail {
+    font-size: 1.1rem;
+    color: #ddd;
+    max-width: 38rem;
+    margin: 1.1rem 0 2rem 0;
+    line-height: 1.8rem;
+}
+
+.btn-container {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn-container button {
+    border: 0.1rem solid #5DB9EE;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-container button:first-child {
+    background: #5DB9EE;
+    color: #000;
+}
+
+.btn-container button:last-child {
+    background: transparent;
+    color: #5DB9EE;
+}
+
+.btn-container button:hover {
+    background: #fff;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+.right-container {
+    background: #000;
+    width: 30%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-container img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #ee5da1;
+    box-shadow: 0 0 30px #000(93, 185, 238, 0.5);
+}
+
+section {
+    min-height: 60vh;
+    padding: 100px 10%;
+    background: #000;
+}
+
+section h2 {
+    color: #5DB9EE;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+section p {
+    color: #ddd;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+section ul,
+section ol {
+    padding-left: 2rem;
+    color: #ddd;
+    line-height: 2rem;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin-top: 1rem;
+}
+
+th,
+td {
+    padding: 1rem;
+    text-align: center;
+    border: 1px solid #5DB9EE;
+}
+
+th {
+    color: #5DB9EE;
+}
+
+td {
+    color: #ddd;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #333;
+}
+
+footer {
+    background: #111;
+    text-align: center;
+    padding: 2rem;
+    color: #bbb;
+}
+
+@media (max-width: 900px) {
+    .personal-container {
+        flex-direction: column;
+    }
+
+    .left-container {
+        width: 100%;
+        padding: 8rem 2rem 3rem 2rem;
+    }
+
+    .right-container {
+        width: 100%;
+        min-height: 50vh;
+    }
+
+    .contact {
+        margin-left: 2rem;
+    }
+
+    .contact h1 {
+        font-size: 3rem;
+    }
+
+    .navlist {
+        gap: 1rem;
+    }
+}
